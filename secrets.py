@@ -1,0 +1,8 @@
+SSID = ''
+PASSWORD = ''
+
+ACCESS_TOKEN = ''
+SERVER_IP_ADDRESS = ''
+
+MQTT_USER = ''
+MQTT_PASS = ''
